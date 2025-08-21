@@ -6,7 +6,7 @@
 - Sui Wallet
 - Enoki Portal hesabı (testnet)
 
-## 1) Move paketini deploy et
+## Adımlar
 ```bash
 cd move/guestbook
 sui move build
