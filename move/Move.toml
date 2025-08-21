@@ -1,0 +1,7 @@
+[package]
+name = "guestbook"
+version = "0.0.1"
+published-at = "0x1"
+
+[addresses]
+guestbook = "0x1"
