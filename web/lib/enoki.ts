@@ -1,0 +1,1 @@
+export const ENOKI_BASE = 'https://api.enoki.mystenlabs.com/v1';
